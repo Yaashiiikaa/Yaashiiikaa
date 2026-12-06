@@ -21,6 +21,7 @@ I'm a Computer Science and Engineering graduate with a strong interest in softwa
 - 📊 Skilled in SQL, ETL workflows, and KPI-driven data analysis
 - 🤖 Exploring AI/ML and AI-powered applications
 - 🔐 Curious about blockchain and decentralized identity
+- 🧑‍🏫 Passionate about training and mentoring, with a knack for explaining complex concepts in simple, easy-to-understand ways
 - 🎯 Aspiring to build secure, scalable, and user-friendly technology solutions
 
 ---
@@ -30,6 +31,7 @@ I'm a Computer Science and Engineering graduate with a strong interest in softwa
 | Category | Skills |
 |---|---|
 | **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white) |
+| **Python Expertise** | Data structures, modular and reusable functions, control flow, file handling, data analysis with NumPy and Pandas, data visualization, clean and readable code |
 | **Web** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) |
 | **Data & Databases** | NumPy, Pandas, Microsoft Excel, ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) |
@@ -57,12 +59,15 @@ A relational database project built to manage vehicle service bookings and custo
 
 ### 2. 🍲 Food Wastage Tracking System
 
-A menu-driven Python application that helps organize surplus food donations and keep clear records.
+A menu-driven Python application that streamlines the management of surplus food donations and maintains accurate, organized records.
 
 **Highlights**
-- Manages food details, donor information, and donation records.
-- Built with functions, loops, conditional statements, and logical operations.
-- Simplifies donation tracking through an organized, easy-to-use workflow.
+- Manages food inventory, donor information, and donation records through a structured, modular design.
+- Implements reusable functions, loops, conditional logic, and input validation for reliable program flow.
+- Separates responsibilities across well-defined functions, keeping the code readable and easy to extend.
+- Simplifies donation tracking and helps reduce food wastage through a clear, user-friendly workflow.
+
+**Python concepts applied:** functions, loops, conditionals, logical operators, data structures, and menu-driven program design
 
 **Tech:** Python
 
@@ -101,6 +106,7 @@ An exploration of decentralized identity (DID) as a privacy-focused, user-contro
 - Building practical applications that solve real-world problems
 - Integrating AI into software applications
 - Learning more about secure authentication and emerging technologies
+- Growing as a trainer by simplifying technical concepts and helping others learn programming and data skills
 
 ---
 
