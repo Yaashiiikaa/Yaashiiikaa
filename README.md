@@ -1,72 +1,114 @@
+<h1 align="center">Hi, I'm Yashika R 👋</h1>
 
-# Hi, I'm Yashika R 👋
+<p align="center">
+  <b>Computer Science Engineer · Software Developer · AI Enthusiast</b><br/>
+  <i>Learning continuously, building thoughtfully, and growing through technology.</i>
+</p>
 
-### Computer Science Engineer | Software Developer | AI Enthusiast
-
-I'm a Computer Science and Engineering graduate passionate about software development, artificial intelligence, and emerging technologies. I enjoy exploring new concepts, developing practical applications, and continuously improving my technical and problem-solving skills.
-
-## About Me
-
-- 🎓 Background in Computer Science and Engineering.
-- 💻 Interested in software development and full-stack engineering.
-- 🤖 Exploring artificial intelligence and AI-powered applications.
-- 🔐 Interested in blockchain technology and decentralized identity.
-- 🌱 Continuously learning through hands-on projects and practical experimentation.
-- 🎯 Aspiring to build secure, scalable, and user-friendly technology solutions.
-
-## Technical Skills
-
-- **Programming Languages:** Python, Java, SQL
-- **Web Technologies:** HTML, CSS, JavaScript
-- **Backend Development:** Node.js
-- **Database:** MongoDB
-- **Tools:** Git, GitHub, VS Code
-- **Areas of Interest:** Artificial Intelligence, Web Development, Blockchain, Data Analytics
-
-## Featured Projects
-
-### 1. Java AI Hub
-
-Java AI Hub is a project focused on making Java programming education more interactive and accessible through AI-assisted learning.
-
-**Key Features**
-- Interactive Java learning resources.
-- Practice activities to strengthen problem-solving skills.
-- Interview preparation resources.
-- AI-assisted learning support.
-
-**Technologies:** HTML, CSS, JavaScript, Node.js
-
-**Objective:** To create an engaging learning platform that helps students improve their Java programming knowledge through structured practice.
-
-### 2. DID-Powered Authentication
-
-DID-Powered Authentication explores decentralized identity (DID) as an approach to digital identity verification, with a focus on privacy, security, and user control.
-
-**Key Areas**
-- Decentralized Identity (DID).
-- Blockchain-based identity verification.
-- Privacy-preserving authentication.
-- Zero-Knowledge Proofs (ZKPs).
-- Secure and user-controlled digital identity.
-
-**Technologies:** Blockchain, DID, Zero-Knowledge Proofs
-
-**Objective:** To explore authentication approaches that improve digital identity privacy and provide users with greater control over their identity information.
-
-## What I'm Working Toward
-
-- Strengthening my programming and software development skills.
-- Building practical applications that address real-world problems.
-- Exploring AI integration into software applications.
-- Learning more about secure authentication and emerging technologies.
-
-
-## Connect With Me
-
-- **GitHub:** [Yaashiiikaa](https://github.com/Yaashiiikaa)
-- **LinkedIn:** [www.linkedin.com/in/yashika-r-467087275]
+<p align="center">
+  <a href="https://github.com/Yaashiiikaa"><img src="https://img.shields.io/badge/GitHub-Yaashiiikaa-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/yashika-r-467087275"><img src="https://img.shields.io/badge/LinkedIn-Yashika%20R-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+</p>
 
 ---
 
-*Learning continuously, building thoughtfully, and growing through technology.*
+## 🙋‍♀️ About Me
+
+I'm a Computer Science and Engineering graduate with a strong interest in software development, data analytics, artificial intelligence, and emerging technologies. I enjoy turning concepts into practical applications, and I learn best through hands-on projects and experimentation.
+
+- 🎓 B.E./B.Tech graduate in Computer Science and Engineering
+- 💻 Interested in software development and full-stack engineering
+- 📊 Skilled in SQL, ETL workflows, and KPI-driven data analysis
+- 🤖 Exploring AI/ML and AI-powered applications
+- 🔐 Curious about blockchain and decentralized identity
+- 🎯 Aspiring to build secure, scalable, and user-friendly technology solutions
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Skills |
+|---|---|
+| **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white) |
+| **Web** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) |
+| **Data & Databases** | NumPy, Pandas, Microsoft Excel, ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) |
+| **AI & ML** | Machine Learning Fundamentals, AI/ML Concepts, Data Visualization |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) VS Code, MySQL Workbench |
+| **Professional Skills** | Communication, Problem Solving, Analytical Thinking, Adaptability, Team Collaboration |
+
+---
+
+## 🚀 Featured Projects
+
+### 1. 🚗 Vehicle Care Management System — SQL ETL & KPI Analysis
+
+A relational database project built to manage vehicle service bookings and customer records, with an ETL pipeline and KPI reporting layer on top.
+
+**Highlights**
+- Designed a normalized relational schema in **MySQL** for customers, vehicles, bookings, and services.
+- Wrote analytical queries using **JOINs, GROUP BY, aggregate functions, and subqueries**.
+- Performed **ETL operations**: data cleaning, transformation, and validation.
+- Generated **KPIs** covering bookings, revenue, cancellation rates, and service performance.
+
+**Tech:** MySQL, MySQL Workbench, SQL
+
+---
+
+### 2. 🍲 Food Wastage Tracking System
+
+A menu-driven Python application that helps organize surplus food donations and keep clear records.
+
+**Highlights**
+- Manages food details, donor information, and donation records.
+- Built with functions, loops, conditional statements, and logical operations.
+- Simplifies donation tracking through an organized, easy-to-use workflow.
+
+**Tech:** Python
+
+---
+
+### 3. ☕ Java AI Hub
+
+An interactive learning platform that makes Java programming education more accessible through AI-assisted support.
+
+**Highlights**
+- Interactive Java learning resources and practice activities.
+- Interview preparation material.
+- AI-assisted learning support.
+
+**Tech:** HTML, CSS, JavaScript, Node.js
+
+---
+
+### 4. 🔐 DID-Powered Authentication
+
+An exploration of decentralized identity (DID) as a privacy-focused, user-controlled approach to digital identity verification.
+
+**Highlights**
+- Blockchain-based identity verification.
+- Privacy-preserving authentication using **Zero-Knowledge Proofs (ZKPs)**.
+- Secure, user-controlled digital identity.
+
+**Tech:** Blockchain, DID, Zero-Knowledge Proofs
+
+---
+
+## 🎯 What I'm Working Toward
+
+- Strengthening my programming and software development skills
+- Deepening my data analysis and SQL expertise
+- Building practical applications that solve real-world problems
+- Integrating AI into software applications
+- Learning more about secure authentication and emerging technologies
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [@Yaashiiikaa](https://github.com/Yaashiiikaa)
+- **LinkedIn:** [Yashika R](https://www.linkedin.com/in/yashika-r-467087275)
+
+---
+
+<p align="center"><i>Thanks for stopping by! ⭐ Feel free to explore my repositories.</i></p>
