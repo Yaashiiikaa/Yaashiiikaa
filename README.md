@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Computer Science Engineer · Software Developer · AI & ML Enthusiast</b><br/>
-  <i>Learning continuously, building thoughtfully, and growing through technology.</i>
+  <i>Learning continuously, building thoughtfully,be Self Motivated and growing through technology.</i>
 </p>
 
 <p align="center">
