@@ -21,7 +21,6 @@ I'm a Computer Science and Engineering graduate with a strong interest in softwa
 - 📊 Skilled in SQL, ETL workflows, and KPI-driven data analysis
 - 🤖 Exploring AI/ML, data-driven decision making, and AI-powered applications
 - 🧠 Interested in applying ML techniques to real-world user experience problems
-- 🎮 Building immersive 3D web experiences with WebGL and Three.js
 - 🧑‍🏫 Passionate about training and mentoring, with a knack for explaining complex concepts in simple, easy-to-understand ways
 - 🎯 Aspiring to build secure, scalable, intelligent, and user-friendly technology solutions
 
